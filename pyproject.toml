@@ -1,0 +1,29 @@
+[project]
+name = "youtube-automation"
+version = "0.1.0"
+description = "Automate YouTube content creation and posting with AI-assisted workflows."
+authors = ["Adarsh <adars@example.com>"]
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.dependencies]
+click = "^8.1.0"
+python-dotenv = "^1.0.0"
+google-api-python-client = "^2.100.0"
+google-auth-httplib2 = "^0.1.0"
+google-auth-oauthlib = "^1.0.0"
+openai = "^1.0.0"
+requests = "^2.31.0"
+
+[project.optional-dependencies]
+test = ["pytest >= 8.0"]
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
